@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <video width="320" height="240" controls loop>
+        <source src="Video_Musik.mp4" type="video/mp4">
+        <p>Your browser does not support the video tag.</p>
+    </video>
+    <audio controls>
+        <source src="Audio_Musik.mp3" type="audio/mp3">
+        <p>Your browser does not support the audio tag.</p>
+    </audio>
+    <iframe width="640" height="480" src="https://youtu.be/rYr8IgbDMYY?si=zSKCoin_YKvcv32u" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<script>
+  var video = document.getElementsByTagName('video')[0];
+  video.currentTime = 10;
+  console.log(video.duration);
+  console.log(video.paused);
+  video.volume = 0.5;
+  console.log(video.muted);
+</script>
+</body>
+</html>
