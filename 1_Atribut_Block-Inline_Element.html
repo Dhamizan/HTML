@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Atribut HTML adalah informasi tambahan yang digunakan untuk mengatur 
+     dan memodifikasi elemen HTML, Contoh: -->
+    <div id="id">Ini elemen id -> pemanggilannya di internal/external css pakai #id</div>
+    <div class="class">Ini elemen class -> pemanggilannya di internal/external css pakai #class</div>
+    <p style="color: blue; font-size: 20px;">Ini elemen style -> untuk inline css</p>
+    <a href="">Ini elemen href -> untuk menentukkan lokasi dari si elemen HTML (bisa juga dipakai pada tag "link")</a><br> <!--br untuk line break-->
+    <a title="Halaman Utama" href="index.html">Ini elemen title -> untuk memberikan judul</a><br>
+    <img src="Utama.png" alt="gambar" height="120px" width="80px"><p>Ini elemen src -> untuk menentukan sumber gambar</p> <!--height untuk tinggi, width untuk lebar-->
+    <img src="Utam.png" alt="gambar"><p>Ini elemen alt -> apabila src salah/tidak dapat dimuat, maka akan memunculkan alternatif teks</p>
+    <a target="_blank" href="https://www.wikipedia.org/">Ini elemen target -> digunakan untuk menentukan target dari hyperlink, di contoh ini, target digunakan untuk membuka hyperlink di jendela tab baru</a>
+    <form action="login.php" method="post">
+        Ini elemen action -> digunakan untuk menentukan aksi dari form
+        Ini elemen method -> digunakan untuk menentukan metode dari form 
+    </form>
+    <!--Ada juga name, kalau di form = kunci data, di anchor = target scroll, di iframe jadi tujuan link dari target-->
+    <form action="submit.php" method="post">
+        <input type="text" name="username" placeholder="Masukkan username">
+        <input type="password" name="password" placeholder="Masukkan password">
+        <input type="submit" value="Login">
+    </form>
+
+    <a href="#bagian2">Lompat ke Bagian 2</a>
+    <h2 name="bagian2">Ini Bagian 2</h2>
+
+    <!-- Kalau pakai HTML5-->
+    <a href="#bagian2">Lompat ke Bagian 2</a>
+    <h2 id="bagian2">Ini Bagian 2</h2>
+
+    <iframe src="belajar.html" name="myFrame"></iframe>
+    <a href="https://id.wikipedia.org/wiki/Indonesia" target="myFrame">Buka wikipedia di Iframe</a>
+
+    <!-- Block Element : Membuat baris baru
+     terdiri dari h1-h6, div, (ul, ol, li), p, form-->
+    <div class="konten-1">
+        <h1>Judul</h1>
+        <p>Paragraf pertama.</p>
+        <p>Paragraf kedua.</p>
+        <ul>
+            <li>Item pertama.</li>
+            <li>Item kedua.</li>
+        </ul>
+    </div>
+
+    <!-- Inline Element : Tidak membuat baris baru
+     terdiri dari span, a, img, (b, i, u, s, strong, em, mark)-->
+    <div class="konten-2">
+        <h1 class="text">Judul</h1>
+        <p class="text">Ini adalah paragraf pertama.</p>
+        <p class="text">Ini adalah paragraf kedua.</p>
+        <a href="#" class="text">Tautan</a>
+        <span class="text">Teks biasa</span>
+        <p>Ini paragraf <span>Ini spannya</span> Hhehehe</p>
+    </div>
+</body>
+</html>
